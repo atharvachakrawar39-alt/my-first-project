@@ -13,4 +13,4 @@ My Learning Journey
 
 This repository contains my beginner projects, notes and practice exercises.
 
-Day 1: Started learning GitHub!# my-first-project
+Day 1: Started learning GitHub!
